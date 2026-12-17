@@ -1,0 +1,21 @@
+# RVC 主程序与模型（自行准备，不提交）
+rvc/
+.venv/
+outputs/
+work/
+dataset/
+logs/
+distill/
+finetune/
+
+# Python
+__pycache__/
+*.pyc
+
+# 模型 / 音频
+*.pth
+*.pt
+*.index
+*.wav
+*.mp3
+*.flac

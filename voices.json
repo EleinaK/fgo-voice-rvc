@@ -1,0 +1,52 @@
+{
+  "fgo_morgan": {
+    "type": "rvc",
+    "display": "FGO 摩根（中文）",
+    "weight": "rvc/assets/weights/morgan.pth"
+  },
+  "fgo_caster": {
+    "type": "rvc",
+    "display": "FGO 术呆（中文）",
+    "weight": "rvc/assets/weights/caster.pth"
+  },
+  "fgo_jeanne_alter": {
+    "type": "rvc",
+    "display": "FGO 黑贞（中文）",
+    "weight": "rvc/assets/weights/jeanne_alter.pth"
+  },
+  "fgo_saber": {
+    "type": "rvc",
+    "display": "FGO 蓝呆（中文）",
+    "weight": "rvc/assets/weights/saber.pth"
+  },
+  "mortis": {
+    "type": "rvc",
+    "display": "莫提斯（中文）",
+    "weight": "rvc/assets/weights/mortis.pth"
+  },
+  "takamatsu_penguin": {
+    "type": "rvc",
+    "display": "高松灯·企鹅版（中文）",
+    "weight": "rvc/assets/weights/takamatsu_penguin.pth"
+  },
+  "wakaba_a": {
+    "type": "rvc",
+    "display": "若叶睦 A（中文）",
+    "weight": "rvc/assets/weights/wakaba_a.pth"
+  },
+  "wakaba_b": {
+    "type": "rvc",
+    "display": "若叶睦 B（中文）",
+    "weight": "rvc/assets/weights/wakaba_b.pth"
+  },
+  "uma_mambo": {
+    "type": "rvc",
+    "display": "赛马娘·曼波欧耶版（中文）",
+    "weight": "rvc/assets/weights/uma_mambo.pth"
+  },
+  "anon_ja": {
+    "type": "fishref",
+    "display": "千早爱音（日语）",
+    "reference_id": "anon"
+  }
+}
